@@ -1,0 +1,10 @@
+{
+  "total_candidates": 0,
+  "evaluated_matches": 0,
+  "accepted_count": 0,
+  "rejected_count": 0,
+  "rejection_reason_histogram": {},
+  "quote_status_histogram_by_provider": {},
+  "top_accepted_edges": [],
+  "blocked_count": 1
+}

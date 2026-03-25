@@ -1,0 +1,100 @@
+{
+  "run_id": "golden-geopolitics-small",
+  "timestamp_iso": "2025-02-21T12:00:00.000Z",
+  "markets_by_provider": {
+    "POLY": [
+      {
+        "question": "Will Russia withdraw from Ukraine by end of 2026?",
+        "title": "Will Russia withdraw from Ukraine by end of 2026?",
+        "clobTokenIds": ["poly-ukraine-1"]
+      },
+      {
+        "question": "Will Taiwan be invaded before 2027?",
+        "title": "Will Taiwan be invaded before 2027?",
+        "clobTokenIds": ["poly-taiwan-1"]
+      }
+    ],
+    "KALSHI": [
+      {
+        "event_title": "Geopolitics",
+        "title": "Will Russia withdraw from Ukraine by end of 2026?",
+        "raw_title": "Will Russia withdraw from Ukraine by end of 2026?",
+        "ticker": "KALSHI-UKR-1",
+        "market_ticker": "KALSHI-UKR-1"
+      },
+      {
+        "event_title": "Geopolitics",
+        "title": "Will Taiwan be invaded before 2027?",
+        "raw_title": "Will Taiwan be invaded before 2027?",
+        "ticker": "KALSHI-TWN-1",
+        "market_ticker": "KALSHI-TWN-1"
+      }
+    ]
+  },
+  "quotes_by_key": {
+    "POLY:poly-ukraine-1": {
+      "quote": {
+        "bid": 0.30,
+        "ask": 0.34,
+        "mid": 0.32,
+        "bid_sz": 200,
+        "ask_sz": 150,
+        "synthetic": false,
+        "source_fields_used": ["bid", "ask"],
+        "provider": "POLY",
+        "status": "ok",
+        "no_bid": null,
+        "no_ask": null
+      },
+      "status": {"status": "ok"}
+    },
+    "POLY:poly-taiwan-1": {
+      "quote": {
+        "bid": 0.12,
+        "ask": 0.15,
+        "mid": 0.135,
+        "bid_sz": 500,
+        "ask_sz": 400,
+        "synthetic": false,
+        "source_fields_used": ["bid", "ask"],
+        "provider": "POLY",
+        "status": "ok",
+        "no_bid": null,
+        "no_ask": null
+      },
+      "status": {"status": "ok"}
+    },
+    "KALSHI:KALSHI-UKR-1": {
+      "quote": {
+        "bid": 0.28,
+        "ask": 0.33,
+        "mid": 0.305,
+        "bid_sz": 180,
+        "ask_sz": 160,
+        "synthetic": false,
+        "source_fields_used": ["yes_bid", "yes_ask"],
+        "provider": "KALSHI",
+        "status": "ok",
+        "no_bid": null,
+        "no_ask": null
+      },
+      "status": {"status": "ok"}
+    },
+    "KALSHI:KALSHI-TWN-1": {
+      "quote": {
+        "bid": 0.10,
+        "ask": 0.14,
+        "mid": 0.12,
+        "bid_sz": 600,
+        "ask_sz": 500,
+        "synthetic": false,
+        "source_fields_used": ["yes_bid", "yes_ask"],
+        "provider": "KALSHI",
+        "status": "ok",
+        "no_bid": null,
+        "no_ask": null
+      },
+      "status": {"status": "ok"}
+    }
+  }
+}

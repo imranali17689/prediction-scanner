@@ -1,0 +1,6 @@
+# Core runtime dependencies
+python-dotenv>=1.0.0
+requests>=2.28.0
+
+# Optional: semantic similarity for matching (--use-embeddings)
+sentence-transformers>=2.2.0

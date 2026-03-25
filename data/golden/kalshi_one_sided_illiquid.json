@@ -1,0 +1,56 @@
+{
+  "run_id": "golden-kalshi-one-sided-illiquid",
+  "timestamp_iso": "2025-02-21T12:00:00.000Z",
+  "markets_by_provider": {
+    "POLY": [
+      {
+        "question": "Will Russia win by 2025?",
+        "title": "Will Russia win by 2025?",
+        "clobTokenIds": ["poly-russia-1"]
+      }
+    ],
+    "KALSHI": [
+      {
+        "event_title": "Geopolitics",
+        "title": "Will Russia win by 2025?",
+        "raw_title": "Will Russia win by 2025?",
+        "ticker": "KALSHI-RUS-1",
+        "market_ticker": "KALSHI-RUS-1"
+      }
+    ]
+  },
+  "quotes_by_key": {
+    "POLY:poly-russia-1": {
+      "quote": {
+        "bid": 0.45,
+        "ask": 0.55,
+        "mid": 0.5,
+        "bid_sz": 100,
+        "ask_sz": 100,
+        "synthetic": false,
+        "source_fields_used": ["bid", "ask"],
+        "provider": "POLY",
+        "status": "ok",
+        "no_bid": null,
+        "no_ask": null
+      },
+      "status": {"status": "ok"}
+    },
+    "KALSHI:KALSHI-RUS-1": {
+      "quote": {
+        "bid": 0.5,
+        "ask": null,
+        "mid": null,
+        "bid_sz": 50,
+        "ask_sz": null,
+        "synthetic": false,
+        "source_fields_used": ["yes_bid"],
+        "provider": "KALSHI",
+        "status": "ok",
+        "no_bid": null,
+        "no_ask": null
+      },
+      "status": {"status": "ok"}
+    }
+  }
+}

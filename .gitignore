@@ -1,0 +1,74 @@
+# Environment and secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Type checkers / linters (if added later)
+.mypy_cache/
+.ruff_cache/
+
+# Logs and local run artifacts
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project-local data outputs (regenerate with `make outputs` or a run)
+data/out/
+data/run_history/*.jsonl
+data/opps_accepted.jsonl
+data/opps_rejected.jsonl
+
+# Optional: scratch metrics from local runs (golden baselines stay in data/golden/)
+data/metrics/replay*.json
+data/metrics/out.json
+
+# User CSV exports if any
+*.csv

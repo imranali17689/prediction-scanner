@@ -1,0 +1,18 @@
+{
+  "total_candidates": 2,
+  "evaluated_matches": 2,
+  "accepted_count": 0,
+  "rejected_count": 2,
+  "rejection_reason_histogram": {
+    "fee_adjusted_negative": 2
+  },
+  "quote_status_histogram_by_provider": {
+    "POLY": {
+      "ok": 2
+    },
+    "KALSHI": {
+      "ok": 2
+    }
+  },
+  "top_accepted_edges": []
+}
